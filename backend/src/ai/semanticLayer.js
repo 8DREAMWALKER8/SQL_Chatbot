@@ -137,7 +137,11 @@ const semanticLayer = {
                 "günlük",
                 "güne göre",
                 "gün bazında"
-            ]
+            ],
+            sqlExpression:
+                "DATETRUNC(day, {dateColumn})"
+            
+            
           },
 
         week: 
@@ -148,7 +152,10 @@ const semanticLayer = {
                 "haftaya göre",
                 "hafta bazında",
                 "haftalara göre"
-            ]
+            ],
+            sqlExpression:
+                "DATETRUNC(iso_week, {dateColumn})"
+            
         },
 
         month: 
@@ -158,7 +165,10 @@ const semanticLayer = {
                 "aya göre",
                 "ay bazında",
                 "aylara göre"
-            ]
+            ],
+            sqlExpression:
+                "DATETRUNC(month, {dateColumn})"
+            
         },
 
         year: 
@@ -168,7 +178,10 @@ const semanticLayer = {
                 "yıla göre",
                 "yıl bazında",
                 "yıllara göre"
-            ]
+            ],
+            sqlExpression:
+                "DATETRUNC(year, {dateColumn})"
+            
         }
     }
 },
