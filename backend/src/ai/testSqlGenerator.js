@@ -49,6 +49,15 @@ const noTimePlan = {
     dimensions: ["product"]
 };
 
+console.log(generateSql({
+    "metric": "revenue",
+    "dimensions": [
+        "product",
+        "category"
+    ],
+    "timeGranularity": "month"
+}));
+
 generateSql(monthlyPlan);
 generateSql(weeklyPlan);
 generateSql(dailyPlan);

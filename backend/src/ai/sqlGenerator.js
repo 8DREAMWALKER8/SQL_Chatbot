@@ -47,6 +47,9 @@ function generateSql(queryPlan){
         selectExpressions.push(`${timeExpression} AS periodStart`);
         groupByExpressions.push(timeExpression);
     }
+    selectExpressions.push(
+    `${metricDefinition.expression} AS ${queryPlan.metric}`
+);
     console.log("SELECT:", selectExpressions);
     console.log("GROUP BY:", groupByExpressions);
 

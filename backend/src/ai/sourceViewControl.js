@@ -48,6 +48,7 @@ if (queryPlan.dimensions !== undefined ){
 
 }
 
+
    
 return {
         valid: errors.length === 0,
